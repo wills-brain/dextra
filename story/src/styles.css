@@ -60,7 +60,7 @@ body[data-theme="light"] .nav-pill { background: rgba(255, 255, 255, 0.6); borde
 /* Hero */
 .hero-card { position: absolute; left: var(--pad); bottom: 64px; max-width: 40rem; padding: 24px 28px; }
 .hero-top { font-size: 13px; line-height: 18px; font-weight: 500; color: var(--night-muted); margin-bottom: 12px; }
-.hero-line { font-size: clamp(24px, 2.7vw, 38px); line-height: 1.2; }
+.hero-line { font-size: clamp(19px, 1.9vw, 27px); line-height: 1.28; }
 .scroll-hint { position: absolute; right: var(--pad); bottom: 64px; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; display: flex; align-items: center; gap: 12px; color: var(--night-muted); }
 .scroll-hint span { width: 48px; height: 1px; background: currentColor; }
 .sec-bar { position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: rgba(255, 255, 255, 0.08); }
