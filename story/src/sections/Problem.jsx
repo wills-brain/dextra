@@ -25,7 +25,7 @@ function Slide({ s, i, p }) {
     <motion.article className="slide slide-chart" style={{ x, opacity }} aria-label={s.label}>
       <p className="kicker">{s.label}</p>
       <h2 className="display"><Rich parts={s.head} /></h2>
-      <SupplyDemandChart draw={draw} />
+      <SupplyDemandChart draw={draw} callout={s.callout} />
     </motion.article>
   );
   return (
@@ -36,7 +36,7 @@ function Slide({ s, i, p }) {
       <p className="body"><Rich parts={s.body} /></p>
       {s.note && <p className="note"><Rich parts={s.note} /></p>}
       {s.stats && <div className="stats">{s.stats.map((t) => (
-        <div key={t.n} className="stat"><span className="dx-num">{t.n}</span><span>{t.t}</span></div>
+        <div key={t.n} className={'stat' + (t.lead ? ' stat-lead' : '')}><span className="dx-num">{t.n}</span><span>{t.t}</span></div>
       ))}</div>}
     </motion.article>
   );

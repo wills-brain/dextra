@@ -44,8 +44,8 @@ export const PROBLEM = [
     head: [['And the shortage ', 0], ['keeps growing.', 1]],
     body: [['The US could be short of up to ', 0], ['86,000 physicians', 1], [' by 2036, including up to ', 0], ['19,900 surgeons', 1], ['.', 0]],
     stats: [
+      { n: '$2.17B', t: 'surgical simulation market projected by 2034, from $0.63B in 2026', ref: 8, lead: true },
       { n: '167,083', t: 'residents and fellows in US training programs', ref: 7 },
-      { n: '$2.17B', t: 'surgical simulation market projected by 2034, from $0.63B in 2026', ref: 8 },
     ],
     refs: [6, 7, 8],
   },
@@ -53,7 +53,9 @@ export const PROBLEM = [
     label: 'Supply vs demand',
     chart: 'supplyDemand',
     head: [['Demand ', 0], ['outruns supply.', 1]],
-    refs: [12],
+    // Beside the 2025 gap: what is being spent on training to close it (not a dollar value of the gap)
+    callout: { k: 'Market to close the gap', n: '$2.17B', t: 'surgical simulation, projected for 2034, up from $0.63B in 2026' },
+    refs: [12, 8],
   },
   {
     label: 'The liability',

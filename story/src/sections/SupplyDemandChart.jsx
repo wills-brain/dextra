@@ -21,7 +21,7 @@ const SUPPLY = [
 ];
 const C_DEMAND = '#B8741A', C_SUPPLY = '#0B8C77'; // validated pair (dataviz validator, light surface)
 
-const W = 560, H = 300, L = 44, R = 548, T = 12, B = 268;
+const W = 580, H = 300, L = 44, R = 548, T = 12, B = 268; // right margin holds the gap bracket
 const Y0 = 760, Y1 = 930;
 const x = (yr) => L + ((yr - 2014) / 11) * (R - L);
 const y = (v) => B - ((v - Y0) / (Y1 - Y0)) * (B - T);
@@ -35,15 +35,17 @@ const band = (set) => {
   return line([...hi, ...lo]) + 'Z';
 };
 
-export function SupplyDemandChart({ draw }) {
+export function SupplyDemandChart({ draw, callout }) {
   // Lines draw in left to right as the slide arrives (a clip that widens with scroll)
   const clipW = useTransform(draw, (d) => Math.max(0, Math.min(1, d)) * (R - L + 8));
+  const gapO = useTransform(draw, [0.85, 1], [0, 1]);
   return (
     <figure className="sd-chart">
       <div className="sd-legend" aria-hidden="true">
         <span><svg width="22" height="8"><line x1="1" y1="4" x2="21" y2="4" stroke={C_DEMAND} strokeWidth="2" strokeLinecap="round" /></svg>Demand</span>
         <span><svg width="22" height="8"><line x1="1" y1="4" x2="21" y2="4" stroke={C_SUPPLY} strokeWidth="2" strokeDasharray="4 3" strokeLinecap="round" /></svg>Supply</span>
       </div>
+      <div className="sd-row">
       <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label="US physicians, projected 2014 to 2025: every demand scenario rises faster than every supply scenario, so the gap widens.">
         <defs><clipPath id="sd-clip"><motion.rect x={L - 4} y={0} height={H} style={{ width: clipW }} /></clipPath></defs>
         {[800, 850, 900].map((v) => (
@@ -61,7 +63,18 @@ export function SupplyDemandChart({ draw }) {
           {DEMAND.map((p, i) => <path key={'d' + i} d={line(p)} fill="none" stroke={C_DEMAND} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" opacity="0.9" />)}
           {SUPPLY.map((p, i) => <path key={'s' + i} d={line(p)} fill="none" stroke={C_SUPPLY} strokeWidth="2" strokeDasharray="5 4" strokeLinecap="round" strokeLinejoin="round" opacity="0.9" />)}
         </g>
+        <motion.g style={{ opacity: gapO }}>
+          <path d={`M${R + 8},${y(904)}h6V${y(826)}h-6`} fill="none" className="sd-bracket" />
+        </motion.g>
       </svg>
+      {callout && (
+        <motion.div className="sd-callout" style={{ opacity: gapO }}>
+          <p className="sd-callout-k">{callout.k}</p>
+          <p className="sd-callout-n dx-num">{callout.n}</p>
+          <p className="sd-callout-t">{callout.t}</p>
+        </motion.div>
+      )}
+      </div>
     </figure>
   );
 }
