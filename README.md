@@ -22,7 +22,17 @@ Import this repo in Vercel. Framework preset: **Other**. Leave the build command
 | `simulation.html` | The steps a learner goes through inside the simulator, and what they need. Copy under each heading is a first pass. |
 | `media/` | `operate.mp4` and `anatomy.mp4` (silent 8 s loops, `.jpg` posters), rendered offline from the case meshes, not recorded in the headset. `peg-transfer.jpg` is a crop of a simulator screenshot. |
 | `motion.js` | Pauses the clips while reduced motion is on. |
-| `styles.css` | All styling. Colours, fonts, widths and easing are variables at the top. |
+| `styles.css` | All styling. Colours, type, spacing and radii are variables at the top. |
+
+## Design
+
+The look follows the Dextra design system (claude.ai artifact "Surgical Sim Design System"; tokens in its `project/tokens.json`). Change a value there first, then copy it into `styles.css`.
+
+- Inter only. Neutral greys do the work: one white panel inset 8px on a `#F7F7F7` frame, 1px 8% borders, no shadows.
+- One ink button per page. Teal (`brand`) is used only for links here, since the site shows no pass or met states.
+- Light by default; dark follows the visitor's system setting with the system's dark values. Clips always sit on the dark `scene` colour.
+- "Not for clinical use" appears at 13px or larger in each page header and in the footer.
+- Two choices the system does not cover, because it was written for the app: the page headline is larger than the app's 22px ceiling (32 to 48px, in the style of the system's cover), and buttons and nav links grow to 44px on touch screens, as the system asks for a touch build.
 
 ## Rules the copy follows
 
