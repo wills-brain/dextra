@@ -18,7 +18,8 @@ const A = anatomyCams(ANAT_POS, ANAT_SCALE);
 // Keys: [progress, camera preset]. Between keys the camera eases (smoothstep), then lags a little.
 export const KEYS = {
   hero: [[0, OR_CAMS.aerial], [0.55, OR_CAMS.room], [1, OR_CAMS.overShoulder]],
-  problem: [[0, OR_CAMS.overShoulder], [0.15, OR_CAMS.overShoulder], [0.29, crowdWide], [0.44, crowdLow], [0.56, OR_CAMS.top], [0.74, OR_CAMS.aerial], [1, OR_CAMS.aerial]],
+  // Five slides, 0.2 each: learned on patients, seats run out, shortage, supply vs demand, liability
+  problem: [[0, OR_CAMS.overShoulder], [0.12, OR_CAMS.overShoulder], [0.23, crowdWide], [0.35, crowdLow], [0.46, OR_CAMS.top], [0.55, OR_CAMS.top], [0.67, OR_CAMS.aerial], [1, OR_CAMS.aerial]],
   dex: [[0, A.slice], [0.3, A.slice], [0.55, A.stack], [0.82, A.plan], [1, A.plan]],
   env: [[0, A.plan], [0.22, A.lap], [1, A.lap]],
 };

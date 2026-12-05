@@ -37,8 +37,8 @@ export function Director({ team, reveal, build, tools, keyLight }) {
     const fov = size.width <= 760 && sec === 'dex' ? fov0 * 1.3 : fov0; // phones: smaller, under the intro text
 
     // Scene state from scroll
-    team.current = 1 - smooth(range(scroll.problem, 0.55, 0.68));
-    reveal.current = smooth(range(scroll.problem, 0.27, 0.45));
+    team.current = 1 - smooth(range(scroll.problem, 0.44, 0.54));
+    reveal.current = smooth(range(scroll.problem, 0.22, 0.36));
     build.current = range(scroll.dex, 0.28, 0.92);
     tools.current = range(scroll.env, 0.12, 0.6);
 

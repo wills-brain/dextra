@@ -10,6 +10,7 @@ export const SOURCES = [
   { id: 8, cite: 'Fortune Business Insights 2026', text: 'Fortune Business Insights. Surgical Simulation Market, updated November 2026 (market-research estimate).', url: 'https://www.fortunebusinessinsights.com/surgical-simulation-market-117907' },
   { id: 9, cite: 'Hardiman 2026 (AMA)', text: 'Hardiman A. Medical liability claim frequency among U.S. physicians. AMA Policy Research Perspectives, April 2026.', url: 'https://www.ama-assn.org/system/files/prp-medical-liability-claim-frequency-2026.pdf' },
   { id: 10, cite: 'Regenbogen et al. 2007', text: 'Regenbogen SE, et al. Patterns of technical error among surgical malpractice claims. Ann Surg. 2007;246:705–711.', url: 'https://doi.org/10.1097/SLA.0b013e31815865f8' },
+  { id: 12, cite: 'AAMC 2016', text: 'IHS Inc. for the AAMC. The Complexities of Physician Supply and Demand, 2016 Update: Projections from 2014 to 2025. April 2016. Chart redrawn from its projected total supply and demand figure; values approximate.', url: 'https://www.aamc.org/data-reports/workforce/report/physician-workforce-projections' },
   { id: 11, cite: 'Gartland et al. 2019', text: 'Gartland RM, et al. What have we learned from malpractice claims involving the surgical management of benign biliary disease? Ann Surg. 2019.', url: 'https://doi.org/10.1097/SLA.0000000000003155' },
 ];
 export const cite = (id) => SOURCES.find((s) => s.id === id);
@@ -47,6 +48,12 @@ export const PROBLEM = [
       { n: '$2.17B', t: 'surgical simulation market projected by 2034, from $0.63B in 2026', ref: 8 },
     ],
     refs: [6, 7, 8],
+  },
+  {
+    label: 'Supply vs demand',
+    chart: 'supplyDemand',
+    head: [['Demand ', 0], ['outruns supply.', 1]],
+    refs: [12],
   },
   {
     label: 'The liability',

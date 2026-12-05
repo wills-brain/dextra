@@ -27,7 +27,7 @@ main { position: relative; z-index: 1; }
 .pin { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; }
 .pin.center { display: grid; place-items: center; }
 .sec-hero { height: 420vh; color: var(--night-ink); }
-.sec-problem { height: 440vh; color: var(--ink); }
+.sec-problem { height: 540vh; color: var(--ink); }
 .sec-whatif { height: 240vh; background: var(--panel); color: var(--ink); }
 .sec-dex { height: 440vh; color: var(--night-ink); }
 .sec-sim { height: 400vh; color: var(--night-ink); }
@@ -88,6 +88,13 @@ body[data-theme="light"] .nav-pill { background: rgba(255, 255, 255, 0.6); borde
 .dots-fill { position: absolute; left: 0; top: 0; height: 100%; background: var(--brand); }
 .dot { position: absolute; top: 50%; width: 8px; height: 8px; border-radius: 4px; translate: -50% -50%; background: rgba(0, 0, 0, 0.3); transition: background-color 300ms ease; }
 .dot.on { background: var(--brand); }
+.sd-chart { margin: 8px 0 0; }
+.sd-chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.sd-legend { display: flex; gap: 20px; margin-bottom: 8px; font-size: 13px; line-height: 18px; color: var(--ink); }
+.sd-legend span { display: inline-flex; align-items: center; gap: 8px; }
+.sd-grid { stroke: rgba(0, 0, 0, 0.08); stroke-width: 1; }
+.sd-axis { stroke: rgba(0, 0, 0, 0.24); stroke-width: 1; }
+.sd-tick { font-size: 12px; fill: var(--ink-muted); font-variant-numeric: tabular-nums; }
 .cites { position: absolute; z-index: 2; left: var(--pad); bottom: 14px; font-size: 11px; line-height: 14px; color: var(--ink-muted); max-width: 30rem; }
 .cites a { color: inherit; text-decoration: none; }
 .cites a:hover { color: var(--brand); text-decoration: underline; }
@@ -147,7 +154,7 @@ body[data-theme="light"] .page-progress { background: var(--brand); }
 /* Phones: shorter scroll runs, text over a scrim, no side nav links */
 @media (max-width: 760px) {
   :root { --pad: 20px; }
-  .sec-hero { height: 300vh; } .sec-problem { height: 380vh; } .sec-whatif { height: 200vh; } .sec-dex { height: 380vh; } .sec-sim { height: 340vh; }
+  .sec-hero { height: 300vh; } .sec-problem { height: 470vh; } .sec-whatif { height: 200vh; } .sec-dex { height: 380vh; } .sec-sim { height: 340vh; }
   .nav nav { display: none; } .nav-pill { justify-content: space-between; }
   .hero-card { left: 12px; right: 12px; bottom: 28px; padding: 18px 20px; }
   .scroll-hint { display: none; }

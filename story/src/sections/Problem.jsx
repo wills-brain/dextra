@@ -2,6 +2,7 @@ import { useRef, useState } from 'react';
 import { motion, useTransform, useMotionValueEvent, AnimatePresence } from 'motion/react';
 import { useSection } from './useSection.js';
 import { Rich } from './Rich.jsx';
+import { SupplyDemandChart } from './SupplyDemandChart.jsx';
 import { PROBLEM, cite } from '../content.js';
 
 // Pinned slides that drift right to left while you scroll and fade at their edges,
@@ -19,6 +20,14 @@ function Slide({ s, i, p }) {
   const opacity = useTransform(p,
     first ? [0, b - w * 0.14, b] : last ? [a, a + w * 0.14, 1] : [a, a + w * 0.14, b - w * 0.14, b],
     first ? [1, 1, 0] : last ? [0, 1, 1] : [0, 1, 1, 0]);
+  const draw = useTransform(p, [a + w * 0.08, a + w * 0.5], [0, 1]);
+  if (s.chart) return (
+    <motion.article className="slide slide-chart" style={{ x, opacity }} aria-label={s.label}>
+      <p className="kicker">{s.label}</p>
+      <h2 className="display"><Rich parts={s.head} /></h2>
+      <SupplyDemandChart draw={draw} />
+    </motion.article>
+  );
   return (
     <motion.article className="slide" style={{ x, opacity }} aria-label={s.label}>
       <p className="kicker">{s.label}</p>
