@@ -16,7 +16,7 @@ export const cite = (id) => SOURCES.find((s) => s.id === id);
 
 export const HERO = {
   top: 'Predictive surgical risk and adaptive education of more doctors, better doctors.',
-  line: [['Dextra turns ', 0], ['2D medical scans', 1], [' into ', 0], ['operations you can rehearse in VR', 1], [', so that we can ', 0], ['predict where a surgeon will struggle', 1], [' and help them improve before they cut.', 0]],
+  line: [['Dextra turns ', 0], ['2D medical scans', 1], [' into ', 0], ['operations you can rehearse in VR', 1], [', so that we can ', 0], ['predict where a surgeon will struggle', 1], [' and help them improve years before they cut.', 0]],
 };
 
 export const PROBLEM = [

@@ -113,12 +113,12 @@ body[data-theme="light"] .nav-pill { background: rgba(255, 255, 255, 0.6); borde
 .sim-head .body { margin-top: 12px; color: var(--night-muted); }
 .sim-tag { position: absolute; right: var(--pad); top: 76px; display: flex; align-items: center; gap: 8px; font-size: 12px; line-height: 16px; padding: 6px 10px; border-radius: var(--r-sm); background: rgba(15, 15, 15, 0.5); border: 1px solid var(--night-line); color: var(--night-ink); }
 .sim-tag .rec { width: 6px; height: 6px; border-radius: 3px; background: var(--brand-bright); }
-.dex-caption-slot { position: absolute; left: 156px; bottom: 48px; width: min(27rem, calc(100vw - 188px)); }
-.dex-caption { padding: 10px 14px; border-radius: var(--r-lg); background: rgba(12, 24, 46, 0.5); border: 1px solid rgba(255, 255, 255, 0.07); color: var(--night-ink);
-  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); font-size: 14px; line-height: 21px; text-wrap: pretty; }
+.dex-caption-slot { position: absolute; left: 156px; bottom: 48px; width: min(52rem, calc(100vw - 188px)); }
+.dex-caption { padding: 20px 26px; border-radius: var(--r-xl); background: rgba(12, 24, 46, 0.5); border: 1px solid rgba(255, 255, 255, 0.07); color: var(--night-ink);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); font-size: clamp(20px, 1.95vw, 28px); line-height: 1.38; letter-spacing: -0.01em; text-wrap: pretty; }
 .dex-caption .tag { font-weight: 500; color: var(--night-muted); }
-.caption-note { margin-top: 6px; padding-left: 2px; font-size: 11px; line-height: 14px; color: var(--night-muted); }
-.dex-caption .who { display: block; font-size: 12px; line-height: 16px; font-weight: 600; color: var(--brand-bright); margin-bottom: 2px; }
+.caption-note { margin-top: 10px; padding-left: 4px; font-size: 15px; line-height: 20px; color: var(--night-muted); }
+.dex-caption .who { display: block; font-size: clamp(15px, 1.25vw, 18px); line-height: 1.3; font-weight: 600; letter-spacing: 0; color: var(--brand-bright); margin-bottom: 8px; }
 .dex-caption.caution { background: rgba(122, 90, 18, 0.72); border-color: rgba(247, 237, 213, 0.25); }
 .dex-caption.caution .who { color: #F7EDD5; }
 
@@ -158,8 +158,10 @@ body[data-theme="light"] .page-progress { background: var(--brand); }
   .intro, .sim-head { top: 72px; }
   .cites { bottom: 14px; right: var(--pad); font-size: 10px; line-height: 13px; }
   .dex-caption-slot { left: 102px; right: 12px; width: auto; bottom: 40px; }
-  .dex-caption { font-size: 13px; line-height: 19px; padding: 8px 12px; }
-  .sim-tag { display: none; }
+  .dex-caption { font-size: 18px; line-height: 1.38; padding: 14px 16px; }
+  .dex-caption .who { font-size: 14px; margin-bottom: 4px; }
+  .caption-note { font-size: 12px; line-height: 16px; }
+    .sim-tag { display: none; }
   .closing-inner { padding-top: 64px; }
 }
 @media (pointer: coarse) { .btn { min-height: 44px; } }
