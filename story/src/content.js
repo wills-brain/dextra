@@ -1,4 +1,8 @@
 // All copy and figures in one place. Every figure names its source (see SOURCES).
+
+// Demo cut: open the page with ?demo for a shorter problem section (2 slides: 850 and 53%).
+export const DEMO = typeof window !== 'undefined' && new URLSearchParams(window.location.search).has('demo');
+const DEMO_CUT = ['The bottleneck', 'The shortage', 'Supply vs demand'];
 export const SOURCES = [
   { id: 1, cite: 'ACGME 2026', text: 'ACGME. Program Requirements for Graduate Medical Education in General Surgery, effective July 2026.', url: 'https://www.acgme.org/globalassets/pfassets/programrequirements/2026-prs/440_generalsurgery_2026.pdf' },
   { id: 2, cite: 'Moore & Bennett 1995', text: 'Moore MJ, Bennett CL. The learning curve for laparoscopic cholecystectomy. Am J Surg. 1995;170:55–59.', url: 'https://doi.org/10.1016/s0002-9610(99)80252-9' },
@@ -20,7 +24,7 @@ export const HERO = {
   line: [['Dextra turns ', 0], ['2D medical scans', 1], [' into ', 0], ['operations you can rehearse in VR', 1], [', so that we can ', 0], ['predict where a surgeon will struggle', 1], [' and help them improve years before they cut.', 0]],
 };
 
-export const PROBLEM = [
+const PROBLEM_ALL = [
   {
     label: 'The problem',
     big: '850',
@@ -66,6 +70,9 @@ export const PROBLEM = [
     refs: [9, 10, 11],
   },
 ];
+export const PROBLEM = DEMO ? PROBLEM_ALL.filter((s) => !DEMO_CUT.includes(s.label)) : PROBLEM_ALL;
+// The 3D cohort is always built from the bottleneck slide, even when the demo hides that slide.
+export const COHORT = PROBLEM_ALL.find((s) => s.cohort).cohort;
 
 export const WHATIF = { lead: 'What if…', line: [['we could train ', 0], ['more', 1], [' doctors, ', 0], ['better', 1], [' doctors?', 0]] };
 

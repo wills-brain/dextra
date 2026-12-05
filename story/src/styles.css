@@ -28,6 +28,7 @@ main { position: relative; z-index: 1; }
 .pin.center { display: grid; place-items: center; }
 .sec-hero { height: 420vh; color: var(--night-ink); }
 .sec-problem { height: 540vh; color: var(--ink); }
+.demo .sec-problem { height: 216vh; } /* ?demo: 2 slides, same scroll per slide */
 .sec-whatif { height: 240vh; background: var(--panel); color: var(--ink); }
 .sec-dex { height: 440vh; color: var(--night-ink); }
 .sec-sim { height: 400vh; color: var(--night-ink); }
@@ -165,7 +166,7 @@ body[data-theme="light"] .page-progress { background: var(--brand); }
 /* Phones: shorter scroll runs, text over a scrim, no side nav links */
 @media (max-width: 760px) {
   :root { --pad: 20px; }
-  .sec-hero { height: 300vh; } .sec-problem { height: 470vh; } .sec-whatif { height: 200vh; } .sec-dex { height: 380vh; } .sec-sim { height: 340vh; }
+  .sec-hero { height: 300vh; } .sec-problem { height: 470vh; } .demo .sec-problem { height: 188vh; } .sec-whatif { height: 200vh; } .sec-dex { height: 380vh; } .sec-sim { height: 340vh; }
   .nav nav { display: none; } .nav-pill { justify-content: space-between; }
   .hero-card { left: 12px; right: 12px; bottom: 28px; padding: 18px 20px; }
   .scroll-hint { display: none; }

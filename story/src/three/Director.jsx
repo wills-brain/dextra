@@ -3,6 +3,12 @@ import { useFrame, useThree } from '@react-three/fiber';
 import * as THREE from 'three';
 import { scroll, range, smooth } from '../scroll.js';
 import { KEYS, HOLD, BG } from './world.js';
+import { DEMO } from '../content.js';
+
+// Scroll ranges in the problem section where the OR team fades and the cohort reveals.
+// Demo (2 slides): the team fades as the camera rises, so the 53% shot matches the full site's; no cohort.
+const TEAM = DEMO ? [0.34, 0.5] : [0.44, 0.54];
+const REVEAL = DEMO ? null : [0.22, 0.36];
 
 const v = new THREE.Vector3(), t = new THREE.Vector3(), c1 = new THREE.Color(), c2 = new THREE.Color();
 const col = Object.fromEntries(Object.entries(BG).map(([k, h]) => [k, new THREE.Color(h)]));
@@ -37,8 +43,8 @@ export function Director({ team, reveal, build, tools, keyLight }) {
     const fov = size.width <= 760 && sec === 'dex' ? fov0 * 1.3 : fov0; // phones: smaller, under the intro text
 
     // Scene state from scroll
-    team.current = 1 - smooth(range(scroll.problem, 0.44, 0.54));
-    reveal.current = smooth(range(scroll.problem, 0.22, 0.36));
+    team.current = 1 - smooth(range(scroll.problem, ...TEAM));
+    reveal.current = REVEAL ? smooth(range(scroll.problem, ...REVEAL)) : 0;
     build.current = range(scroll.dex, 0.28, 0.92);
     tools.current = range(scroll.env, 0.12, 0.6);
 

@@ -2,6 +2,7 @@
 import { OR_CAMS } from './OperatingRoom.jsx';
 import { cohortCams } from './Cohort.jsx';
 import { anatomyCams } from './Anatomy.jsx';
+import { DEMO } from '../content.js';
 
 export const COHORT_POS = [30, 0, 0];
 export const ANAT_POS = [60, 1.4, 0];
@@ -19,7 +20,10 @@ const A = anatomyCams(ANAT_POS, ANAT_SCALE);
 export const KEYS = {
   hero: [[0, OR_CAMS.aerial], [0.55, OR_CAMS.room], [1, OR_CAMS.overShoulder]],
   // Five slides, 0.2 each: learned on patients, seats run out, shortage, supply vs demand, liability
-  problem: [[0, OR_CAMS.overShoulder], [0.12, OR_CAMS.overShoulder], [0.23, crowdWide], [0.35, crowdLow], [0.46, OR_CAMS.top], [0.55, OR_CAMS.top], [0.67, OR_CAMS.aerial], [1, OR_CAMS.aerial]],
+  // Demo (?demo), two slides, half each: learned on patients, liability. Rise to the aerial between them.
+  problem: DEMO
+    ? [[0, OR_CAMS.overShoulder], [0.3, OR_CAMS.overShoulder], [0.56, OR_CAMS.aerial], [1, OR_CAMS.aerial]]
+    : [[0, OR_CAMS.overShoulder], [0.12, OR_CAMS.overShoulder], [0.23, crowdWide], [0.35, crowdLow], [0.46, OR_CAMS.top], [0.55, OR_CAMS.top], [0.67, OR_CAMS.aerial], [1, OR_CAMS.aerial]],
   dex: [[0, A.slice], [0.3, A.slice], [0.55, A.stack], [0.82, A.plan], [1, A.plan]],
   env: [[0, A.plan], [0.22, A.lap], [1, A.lap]],
 };

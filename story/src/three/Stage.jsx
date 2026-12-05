@@ -10,9 +10,7 @@ import { LapTools } from './LapTools.jsx';
 import { Director } from './Director.jsx';
 import { COHORT_POS, ANAT_POS, ANAT_SCALE } from './world.js';
 import { scroll, onSection } from '../scroll.js';
-import { PROBLEM } from '../content.js';
-
-const cohort = PROBLEM[1].cohort;
+import { COHORT as cohort } from '../content.js';
 
 // Only draw what the current section needs.
 function useVisible() {
