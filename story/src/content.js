@@ -86,7 +86,7 @@ export const DEX = {
 
 export const INSIM = {
   head: [['Dex works ', 0], ['beside you.', 1]],
-  sub: 'Hold a button and ask. Dex answers out loud and on screen while you keep operating.',
+  sub: 'Hold a button and ask. Dex also watches what you’re doing and flags when you deviate from the surgical plan, cross a boundary, or make a mistake.',
   captions: [
     { kind: 'caption', text: 'Lift the fundus up and toward the right shoulder.' },
     { kind: 'caption', text: 'Good exposure. Now clear the triangle.' },
