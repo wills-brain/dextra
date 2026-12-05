@@ -1,6 +1,8 @@
 # Dextra website
 
-The public product site for Dextra, written for the people who use it (students and residents). Plain HTML and CSS, no build step. Hosted on Vercel as a static site.
+**The live site is the story page in [`story/`](story/README.md).** `vercel.json` tells Vercel to build it (`cd story && npm ci && npm run build`) and serve `story/dist`. The plain HTML pages described below are kept in the repo but are no longer served.
+
+The older product site was written for the people who use it (students and residents). Plain HTML and CSS, no build step.
 
 The simulator (Unity) and the trainee web app (scores, replay, attending) live in the `nychackathon` repo and are not part of this site.
 
@@ -12,7 +14,7 @@ python3 -m http.server 8080   # then open http://localhost:8080
 
 ## Deploy on Vercel
 
-Import this repo in Vercel. Framework preset: **Other**. Leave the build command and output directory empty; Vercel serves the files from the repo root.
+`vercel.json` sets the install and build commands and the output folder, so the project's own settings can stay as they are. Every push to `main` deploys to production; other branches get preview deployments.
 
 ## Files
 

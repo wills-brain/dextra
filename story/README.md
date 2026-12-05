@@ -11,7 +11,7 @@ npm run dev        # http://localhost:5174
 npm run build      # static output in story/dist
 ```
 
-On Vercel, add a second project from this repo with **Root Directory** `story` (framework preset Vite). The main site at the repo root is unchanged.
+This page is the whole live site: the repo's root `vercel.json` builds it and serves `story/dist`.
 
 ## How it is built
 
