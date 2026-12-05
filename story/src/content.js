@@ -58,7 +58,7 @@ export const PROBLEM = [
   },
 ];
 
-export const WHATIF = { lead: 'What if…', line: [['we could train ', 0], ['more', 1], [', ', 0], ['better', 1], [' doctors?', 0]] };
+export const WHATIF = { lead: 'What if…', line: [['we could train ', 0], ['more', 1], [' doctors, ', 0], ['better', 1], [' doctors?', 0]] };
 
 export const DEX = {
   kicker: 'Introducing',
