@@ -81,7 +81,7 @@ export const WHATIF = { lead: 'What if…', line: [['we could train ', 0], ['mor
 export const DEX = {
   kicker: 'Introducing',
   name: 'Dex',
-  line: [['Turn any ', 0], ['2D patient case study', 1], [' into a ', 0], ['3D projection', 1], [', in ', 0], ['VR', 1], [', to ', 0], ['adaptively teach', 1], [' surgical skills.', 0]],
+  line: [['Dex tracks ', 0], ['instrument kinematics', 1], [' frame by frame, flagging inefficient trajectories and poorly calibrated force application in real time. Its model is trained on ', 0], ['30M+ frames of operative video', 1], [' and fine-tuned to deliver corrective feedback and ', 0], ['predict gaps', 1], [' that require training before the real op.', 0]],
   // Slide 1: Dex presents the case as a one-sentence vignette. The scan is real; the story is illustrative.
   vignette: 'Hi! I’m Dex. Meet Ana Rivera, 52, with two days of right upper quadrant pain, fever and a positive Murphy’s sign. We suspect acute cholecystitis, so she had a CT. Let’s enter the surgical theater.',
   vignetteNote: 'Illustrative case, real de-identified CT.',
@@ -95,7 +95,7 @@ export const DEX = {
 
 export const INSIM = {
   head: [['Dex works ', 0], ['beside you.', 1]],
-  sub: 'Hold a button and ask. Dex also watches what you’re doing and flags when you deviate from the surgical plan, cross a boundary, or make a mistake.',
+  sub: 'Hold a button and ask. Dex also watches for when you deviate from your predefined surgical plan or get near critical structures.',
   captions: [
     { kind: 'caption', text: 'Lift the fundus up and toward the right shoulder.' },
     { kind: 'caption', text: 'Good exposure. Now clear the triangle.' },
@@ -105,11 +105,12 @@ export const INSIM = {
 };
 
 export const CLOSING = {
-  head: [['Train more surgeons. ', 0], ['Train them better.', 1]],
+  head: [['Train more surgeons, ', 0], ['better surgeons.', 1]],
   // Specialties as in the instructor app's specialty list (website/app/instructor.html).
   specialties: ['General surgery', 'Hepatobiliary', 'Colorectal', 'Urology', 'Gynecology'],
-  operations: '150+ operations',
-  cta: { label: 'See the simulation', href: '/simulation.html' },
+  operations: '50+ operations, custom curricula',
+  pitch: 'Try Dex, an attending that teaches you before you make the first cut.',
+  cta: { label: 'Email us', href: 'mailto:contactwilliamshiu@gmail.com?subject=Trying%20Dex' },
   team: [
     { name: 'Chang Lu', href: 'https://www.linkedin.com/in/changxianlu/', bio: 'Brown BS/MD, Co-Founder Insurf (YC S26, exited)' },
     { name: 'William Shiu', href: 'https://www.linkedin.com/in/williamshiu1/', bio: 'Yale Math, Team USA IYPT' },

@@ -124,7 +124,7 @@ body[data-theme="light"] .nav-pill { background: rgba(255, 255, 255, 0.6); borde
 /* Meet Dex */
 .intro { position: absolute; left: var(--pad); top: 96px; max-width: 34rem; }
 .dex-name { font-size: clamp(56px, 8vw, 112px); line-height: 1; font-weight: 600; letter-spacing: -0.045em; margin-bottom: 16px; }
-.intro-line { color: var(--night-ink); }
+.intro-line { color: var(--night-ink); font-size: clamp(17px, 1.45vw, 21px); line-height: 1.45; letter-spacing: -0.005em; text-wrap: pretty; max-width: 36rem; }
 
 /* Dark scenes: a soft scrim behind the top-left text so it reads over bright tissue */
 .sec-dex .pin::before, .sec-sim .pin::before { content: ""; position: absolute; inset: 0; pointer-events: none;
@@ -132,8 +132,9 @@ body[data-theme="light"] .nav-pill { background: rgba(255, 255, 255, 0.6); borde
               linear-gradient(0deg, rgba(14, 28, 52, 0.6) 0%, rgba(14, 28, 52, 0) 30%); }
 
 /* In the simulation */
-.sim-head { position: absolute; left: var(--pad); top: 96px; max-width: 30rem; }
-.sim-head .body { margin-top: 12px; color: var(--night-muted); }
+.sim-head { position: absolute; left: var(--pad); top: 96px; max-width: 34rem; }
+.intro, .sim-head { text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 0 18px rgba(8, 14, 28, 0.6); }
+.sim-head .body { margin-top: 14px; color: var(--night-muted); font-size: clamp(17px, 1.45vw, 21px); line-height: 1.45; max-width: 34rem; text-wrap: pretty; }
 .sim-tag { position: absolute; right: var(--pad); top: 76px; display: flex; align-items: center; gap: 8px; font-size: 12px; line-height: 16px; padding: 6px 10px; border-radius: var(--r-sm); background: rgba(15, 15, 15, 0.5); border: 1px solid var(--night-line); color: var(--night-ink); }
 .sim-tag .rec { width: 6px; height: 6px; border-radius: 3px; background: var(--brand-bright); }
 .dex-caption-slot { position: absolute; left: 156px; bottom: 48px; width: min(42rem, calc(100vw - 188px)); }
@@ -149,8 +150,10 @@ body[data-theme="light"] .nav-pill { background: rgba(255, 255, 255, 0.6); borde
 .sec-closing { position: relative; z-index: 1; background: var(--frame); padding: 8px; }
 .closing-inner { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r-xl); padding: 96px var(--pad) 96px; }
 .closing-head { font-size: clamp(32px, 4.6vw, 64px); line-height: 1.08; letter-spacing: -0.03em; max-width: 44rem; margin-bottom: 16px; }
-.closing-meta { font-size: clamp(15px, 1.25vw, 18px); line-height: 1.5; color: var(--ink-muted); max-width: 44rem; margin-bottom: 28px; text-wrap: pretty; }
-.closing-meta strong { font-weight: 600; color: var(--ink); }
+.closing-meta { font-size: clamp(15px, 1.25vw, 18px); line-height: 1.5; color: var(--ink-muted); max-width: 54rem; margin-bottom: 28px; text-wrap: pretty; }
+.closing-meta strong { font-weight: 600; color: var(--ink); white-space: nowrap; }
+.closing-head strong { display: block; }
+.closing-pitch { font-size: clamp(17px, 1.45vw, 21px); line-height: 1.45; color: var(--ink); max-width: 40rem; margin-bottom: 20px; text-wrap: pretty; }
 /* Footer: team line and a slow, one-color row of school wordmarks */
 .site-foot { padding: 28px var(--pad) 32px; display: grid; gap: 20px; }
 .foot-team { font-size: 13px; line-height: 18px; color: var(--ink-muted); }
@@ -207,6 +210,7 @@ body[data-theme="light"] .page-progress { background: var(--brand); }
   .sd-callout { flex: none; }
   .dots { width: 70vw; bottom: 56px; }
   .intro, .sim-head { top: 72px; }
+  .sim-head .body { color: var(--night-ink); }
   .cites { bottom: 14px; right: var(--pad); font-size: 10px; line-height: 13px; }
   .dex-caption-slot { left: 102px; right: 12px; width: auto; bottom: 40px; }
   .dex-caption { font-size: 15px; line-height: 1.38; padding: 11px 13px; }

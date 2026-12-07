@@ -13,6 +13,7 @@ export function Closing() {
         <p className="closing-meta">
           {CLOSING.specialties.join(' · ')} · <strong>{CLOSING.operations}</strong>
         </p>
+        <p className="closing-pitch">{CLOSING.pitch}</p>
         <a className="btn btn-primary" href={CLOSING.cta.href}>{CLOSING.cta.label}</a>
       </div>
       <footer className="site-foot">
