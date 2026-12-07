@@ -83,7 +83,7 @@ export const DEX = {
   name: 'Dex',
   line: [['Dex tracks ', 0], ['instrument kinematics', 1], [' frame by frame, flagging inefficient trajectories and poorly calibrated force application in real time.', 0]],
   // Under the name from the 'Scrub in' line on, in place of the line above.
-  lineLater: { from: 'Scrub in', parts: [['Dex is trained on ', 0], ['30M+ frames of operative video', 1], [', fine-tuned to deliver ', 0], ['adaptive feedback', 1], [' to your movements so you can fine-tune your skills before the real op.', 0]] },
+  lineLater: { from: 'Scrub in', parts: [['Dex is trained on ', 0], ['30M+ frames of operative video', 1], [', then fine-tuned to deliver ', 0], ['adaptive feedback', 1], [' to your movements so you can fine-tune your skills before the real op.', 0]] },
   // Slide 1: Dex says hello, large in the middle; on the way to the corner the hello gives way to the case.
   // The scan is real; the story is illustrative.
   hello: 'Hi, I’m Dex!',
