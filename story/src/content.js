@@ -21,6 +21,8 @@ export const cite = (id) => SOURCES.find((s) => s.id === id);
 
 export const HERO = {
   top: 'Predictive surgical risk and adaptive education of more doctors, better doctors.',
+  // Shown first, same size as `line`; flips to `line` after a slight scroll. `line` stays the h1.
+  intro: [['Train ', 0], ['more', 1], [' doctors, ', 0], ['better', 1], [' doctors.', 0]],
   line: [['Dextra turns ', 0], ['2D medical scans', 1], [' into ', 0], ['operations you can rehearse in VR', 1], [', so that we can ', 0], ['predict where a surgeon will struggle', 1], [' and help them improve years before they cut.', 0]],
 };
 
@@ -79,7 +81,7 @@ export const WHATIF = { lead: 'What if…', line: [['we could train ', 0], ['mor
 export const DEX = {
   kicker: 'Introducing',
   name: 'Dex',
-  line: [['Custom ', 0], ['3D projections', 1], [' of ', 0], ['2D medical case studies', 1], [', in ', 0], ['VR', 1], [', to ', 0], ['adaptively teach', 1], [' surgical skills.', 0]],
+  line: [['Turn any ', 0], ['2D patient case study', 1], [' into a ', 0], ['3D projection', 1], [', in ', 0], ['VR', 1], [', to ', 0], ['adaptively teach', 1], [' surgical skills.', 0]],
   // Slide 1: Dex presents the case as a one-sentence vignette. The scan is real; the story is illustrative.
   vignette: 'Hi! I’m Dex. Meet Ana Rivera, 52, with two days of right upper quadrant pain, fever and a positive Murphy’s sign. We suspect acute cholecystitis, so she had a CT. Let’s enter the surgical theater.',
   vignetteNote: 'Illustrative case, real de-identified CT.',
@@ -104,6 +106,9 @@ export const INSIM = {
 
 export const CLOSING = {
   head: [['Train more surgeons. ', 0], ['Train them better.', 1]],
+  // Specialties as in the instructor app's specialty list (website/app/instructor.html).
+  specialties: ['General surgery', 'Hepatobiliary', 'Colorectal', 'Urology', 'Gynecology'],
+  operations: '150+ operations',
   cta: { label: 'See the simulation', href: '/simulation.html' },
 };
 

@@ -10,6 +10,9 @@ export function Closing() {
     <section ref={ref} className="sec-closing">
       <div className="closing-inner">
         <h2 className="display closing-head"><Rich parts={CLOSING.head} /></h2>
+        <p className="closing-meta">
+          {CLOSING.specialties.join(' · ')} · <strong>{CLOSING.operations}</strong>
+        </p>
         <a className="btn btn-primary" href={CLOSING.cta.href}>{CLOSING.cta.label}</a>
       </div>
     </section>
