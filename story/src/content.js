@@ -22,7 +22,7 @@ export const cite = (id) => SOURCES.find((s) => s.id === id);
 export const HERO = {
   top: 'Predictive surgical risk and adaptive education of more doctors, better doctors.',
   // Shown first, same size as `line`; flips to `line` after a slight scroll. `line` stays the h1.
-  intro: [['Train ', 0], ['more', 1], [' doctors, ', 0], ['better', 1], [' doctors.', 0]],
+  intro: [['Predict', 1], [' how you will ', 0], ['perform', 1], [' in surgery.', 0]],
   line: [['Dextra turns ', 0], ['2D medical scans', 1], [' into ', 0], ['operations you can rehearse in VR', 1], [', so that we can ', 0], ['predict where a surgeon will struggle', 1], [' and help them improve years before they cut.', 0]],
 };
 
@@ -110,5 +110,13 @@ export const CLOSING = {
   specialties: ['General surgery', 'Hepatobiliary', 'Colorectal', 'Urology', 'Gynecology'],
   operations: '150+ operations',
   cta: { label: 'See the simulation', href: '/simulation.html' },
+  team: [
+    { name: 'William Shiu', href: 'https://www.linkedin.com/in/williamshiu1/', bio: 'Yale Math, Team USA IYPT' },
+    { name: 'Chang Lu', href: 'https://www.linkedin.com/in/changxianlu/', bio: 'Brown BS/MD, Co-Founder Insurf (YC S26, exited)' },
+    { name: 'Yohan Kim', href: 'https://www.linkedin.com/in/yohan-kim-harvard/', bio: 'Harvard Biology, Premed' },
+    { name: 'Kate D’Orazio', href: 'https://www.linkedin.com/in/kddorazio/', bio: 'Harvard' },
+  ],
+  // Typeset wordmarks in one color, not the schools' official logo files.
+  schools: [{ name: 'Harvard', mark: 'HARVARD' }, { name: 'Yale', mark: 'Yale' }, { name: 'Brown PLME', mark: 'Brown', sub: 'PLME' }],
 };
 

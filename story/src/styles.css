@@ -151,6 +151,30 @@ body[data-theme="light"] .nav-pill { background: rgba(255, 255, 255, 0.6); borde
 .closing-head { font-size: clamp(32px, 4.6vw, 64px); line-height: 1.08; letter-spacing: -0.03em; max-width: 44rem; margin-bottom: 16px; }
 .closing-meta { font-size: clamp(15px, 1.25vw, 18px); line-height: 1.5; color: var(--ink-muted); max-width: 44rem; margin-bottom: 28px; text-wrap: pretty; }
 .closing-meta strong { font-weight: 600; color: var(--ink); }
+/* Footer: team line and a slow, one-color row of school wordmarks */
+.site-foot { padding: 28px var(--pad) 32px; display: grid; gap: 20px; }
+.foot-team { font-size: 13px; line-height: 18px; color: var(--ink-muted); }
+.foot-team > span:first-child { font-weight: 500; color: var(--ink); }
+.foot-team a { white-space: nowrap; color: inherit; text-decoration: underline; text-decoration-color: rgba(0, 0, 0, 0.18); text-underline-offset: 3px; }
+.foot-team a:hover { color: var(--ink); text-decoration-color: currentColor; }
+.member { position: relative; }
+.member-tip { position: absolute; left: 0; bottom: calc(100% + 8px); z-index: 5; width: max-content; max-width: min(28rem, calc(100vw - 32px)); padding: 6px 10px; border-radius: var(--r-sm); background: var(--ink); color: var(--on-primary); font-size: 12px; line-height: 16px; font-weight: 400; white-space: normal; pointer-events: none; opacity: 0; visibility: hidden; transform: translateY(4px); transition: opacity 140ms ease-out, transform 140ms ease-out, visibility 140ms; }
+@media (hover: hover) { .member:hover .member-tip { opacity: 1; visibility: visible; transform: none; } }
+.member:has(a:focus-visible) .member-tip { opacity: 1; visibility: visible; transform: none; }
+.marquee { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); }
+.marquee-track { display: flex; width: max-content; animation: marquee 40s linear infinite; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+.marquee-half { display: flex; align-items: center; gap: 72px; padding-right: 72px; }
+.school { display: inline-flex; align-items: center; gap: 10px; color: var(--ink-muted); white-space: nowrap; }
+.school-mark { font: 600 24px/1 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif; letter-spacing: 0.01em; }
+.school-mark.caps { font-size: 20px; letter-spacing: 0.16em; }
+.school-sub { font: 600 11px/1 var(--font); letter-spacing: 0.14em; padding-left: 10px; border-left: 1px solid currentColor; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { animation: none; width: auto; justify-content: center; }
+  .marquee-half + .marquee-half, .marquee-half .school:nth-child(n+4) { display: none; }
+  .marquee { -webkit-mask-image: none; mask-image: none; }
+}
 .btn { display: inline-flex; align-items: center; height: 28px; padding: 0 12px; font: 500 13px/18px var(--font); text-decoration: none; border-radius: var(--r-sm); border: 1px solid var(--line); }
 .btn-primary { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
 .btn-primary:hover { opacity: 0.86; }
@@ -190,6 +214,9 @@ body[data-theme="light"] .page-progress { background: var(--brand); }
   .caption-note { font-size: 12px; line-height: 16px; }
     .sim-tag { display: none; }
   .closing-inner { padding-top: 64px; }
+  .site-foot { padding: 24px 12px 28px; }
+  .marquee-half { gap: 48px; padding-right: 48px; }
+  .school-mark { font-size: 20px; } .school-mark.caps { font-size: 17px; }
 }
 @media (pointer: coarse) { .btn { min-height: 44px; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
