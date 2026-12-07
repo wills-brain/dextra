@@ -81,9 +81,13 @@ export const WHATIF = { lead: 'What if…', line: [['we could train ', 0], ['mor
 export const DEX = {
   kicker: 'Introducing',
   name: 'Dex',
-  line: [['Dex tracks ', 0], ['instrument kinematics', 1], [' frame by frame, flagging inefficient trajectories and poorly calibrated force application in real time. Its model is trained on ', 0], ['30M+ frames of operative video', 1], [' and fine-tuned to deliver corrective feedback and ', 0], ['predict gaps', 1], [' that require training before the real op.', 0]],
-  // Slide 1: Dex presents the case as a one-sentence vignette. The scan is real; the story is illustrative.
-  vignette: 'Hi! I’m Dex. Meet Ana Rivera, 52, with two days of right upper quadrant pain, fever and a positive Murphy’s sign. We suspect acute cholecystitis, so she had a CT. Let’s enter the surgical theater.',
+  line: [['Dex tracks ', 0], ['instrument kinematics', 1], [' frame by frame, flagging inefficient trajectories and poorly calibrated force application in real time.', 0]],
+  // Under the name from the 'Scrub in' line on, in place of the line above.
+  lineLater: { from: 'Scrub in', parts: [['Dex is trained on ', 0], ['30M+ frames of operative video', 1], [', fine-tuned to deliver ', 0], ['adaptive feedback', 1], [' to your movements so you can fine-tune your skills before the real op.', 0]] },
+  // Slide 1: Dex says hello, large in the middle; on the way to the corner the hello gives way to the case.
+  // The scan is real; the story is illustrative.
+  hello: 'Hi, I’m Dex!',
+  vignette: 'Meet Ana Rivera, 52, with two days of right upper quadrant pain, fever and a positive Murphy’s sign. We suspect acute cholecystitis, so she had a CT. Let’s enter the surgical theater.',
   vignetteNote: 'Illustrative case, real de-identified CT.',
   // Then three short lines in Dex's voice while the scan becomes 3D.
   features: [

@@ -124,6 +124,8 @@ body[data-theme="light"] .nav-pill { background: rgba(255, 255, 255, 0.6); borde
 /* Meet Dex */
 .intro { position: absolute; left: var(--pad); top: 96px; max-width: 34rem; }
 .dex-name { font-size: clamp(56px, 8vw, 112px); line-height: 1; font-weight: 600; letter-spacing: -0.045em; margin-bottom: 16px; }
+.intro-lines { display: grid; }
+.intro-lines > .intro-line { grid-area: 1 / 1; transition: opacity 300ms ease; }
 .intro-line { color: var(--night-ink); font-size: clamp(17px, 1.45vw, 21px); line-height: 1.45; letter-spacing: -0.005em; text-wrap: pretty; max-width: 36rem; }
 
 /* Dark scenes: a soft scrim behind the top-left text so it reads over bright tissue */
@@ -140,6 +142,11 @@ body[data-theme="light"] .nav-pill { background: rgba(255, 255, 255, 0.6); borde
 .dex-caption-slot { position: absolute; left: 156px; bottom: 48px; width: min(42rem, calc(100vw - 188px)); }
 .dex-caption { padding: 16px 21px; border-radius: var(--r-xl); background: rgba(12, 24, 46, 0.5); border: 1px solid rgba(255, 255, 255, 0.07); color: var(--night-ink);
   backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); font-size: clamp(16px, 1.56vw, 22px); line-height: 1.38; letter-spacing: -0.01em; text-wrap: pretty; }
+.dex-caption.vig { position: relative; max-width: 100%; }
+.vig-body { overflow: hidden; display: grid; }
+.vig-body > p { grid-area: 1 / 1; }
+.vig-hello { white-space: nowrap; }
+.vig-measure { position: absolute; visibility: hidden; white-space: nowrap; pointer-events: none; left: 0; top: 0; }
 .dex-caption .tag { font-weight: 500; color: var(--night-muted); }
 .caption-note { margin-top: 8px; padding-left: 4px; font-size: 12px; line-height: 16px; color: var(--night-muted); }
 .dex-caption .who { display: block; font-size: clamp(12px, 1vw, 14px); line-height: 1.3; font-weight: 600; letter-spacing: 0; color: var(--brand-bright); margin-bottom: 6px; }

@@ -45,7 +45,7 @@ export function Director({ team, reveal, build, tools, keyLight }) {
     // Scene state from scroll
     team.current = 1 - smooth(range(scroll.problem, ...TEAM));
     reveal.current = REVEAL ? smooth(range(scroll.problem, ...REVEAL)) : 0;
-    build.current = range(scroll.dex, 0.28, 0.92);
+    build.current = range(scroll.dex, 0.37, 0.93);
     tools.current = range(scroll.env, 0.12, 0.6);
 
     // Background and fog: dark room at night, light studio for the problem, navy behind Dex

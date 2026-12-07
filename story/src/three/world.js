@@ -24,7 +24,8 @@ export const KEYS = {
   problem: DEMO
     ? [[0, OR_CAMS.overShoulder], [0.3, OR_CAMS.overShoulder], [0.56, OR_CAMS.aerial], [1, OR_CAMS.aerial]]
     : [[0, OR_CAMS.overShoulder], [0.12, OR_CAMS.overShoulder], [0.23, crowdWide], [0.35, crowdLow], [0.46, OR_CAMS.top], [0.55, OR_CAMS.top], [0.67, OR_CAMS.aerial], [1, OR_CAMS.aerial]],
-  dex: [[0, A.slice], [0.3, A.slice], [0.55, A.stack], [0.82, A.plan], [1, A.plan]],
+  // Dex: the CT slice holds through the opening and the case (sections/dexTiming.js), then builds up.
+  dex: [[0, A.slice], [0.39, A.slice], [0.62, A.stack], [0.85, A.plan], [1, A.plan]],
   env: [[0, A.plan], [0.22, A.lap], [1, A.lap]],
 };
 // The closing panel scrolls over the last shot; hold it.
