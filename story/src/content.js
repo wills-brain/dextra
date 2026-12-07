@@ -111,8 +111,8 @@ export const CLOSING = {
   operations: '150+ operations',
   cta: { label: 'See the simulation', href: '/simulation.html' },
   team: [
-    { name: 'William Shiu', href: 'https://www.linkedin.com/in/williamshiu1/', bio: 'Yale Math, Team USA IYPT' },
     { name: 'Chang Lu', href: 'https://www.linkedin.com/in/changxianlu/', bio: 'Brown BS/MD, Co-Founder Insurf (YC S26, exited)' },
+    { name: 'William Shiu', href: 'https://www.linkedin.com/in/williamshiu1/', bio: 'Yale Math, Team USA IYPT' },
     { name: 'Yohan Kim', href: 'https://www.linkedin.com/in/yohan-kim-harvard/', bio: 'Harvard Biology, Premed' },
     { name: 'Kate D’Orazio', href: 'https://www.linkedin.com/in/kddorazio/', bio: 'Harvard' },
   ],
